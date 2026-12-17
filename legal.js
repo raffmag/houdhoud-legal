@@ -46,7 +46,7 @@
     });
     const h1 = document.querySelector("h1");
     if (h1) {
-      document.title = `${h1.innerText.replace(/\s+/g, " ").trim()} · HoudHoud`;
+      document.title = `${h1.innerText.replace(/\s+/g, " ").trim()} · Soual`;
     }
   }
 
@@ -75,7 +75,7 @@
       top.innerHTML = `
         <a class="brand" href="index.html">
           <img src="logo.png?v=1" width="32" height="32" alt="">
-          <strong>HoudHoud</strong>
+          <strong>Soual</strong>
         </a>
         <nav>${nav}</nav>
         ${lang}`;
@@ -86,8 +86,8 @@
       wrap.innerHTML = `
       <div class="island">
         <a class="brand" href="index.html">
-          <img src="logo.png?v=1" width="36" height="36" alt="HoudHoud">
-          <strong>HoudHoud</strong>
+          <img src="logo.png?v=1" width="36" height="36" alt="Soual">
+          <strong>Soual</strong>
         </a>
         <nav>${nav}</nav>
         ${lang}
@@ -105,7 +105,7 @@
       const foot = document.createElement("footer");
       foot.className = classic ? "doc-foot" : "site-foot";
       foot.innerHTML = `
-        <span>© 2026 HoudHoud</span>
+        <span>© 2026 Soual</span>
         <nav>
           <a href="privacy.html" data-en="Privacy" data-fr="Confidentialité">Privacy</a>
           <a href="terms.html" data-en="Terms" data-fr="Conditions">Terms</a>
